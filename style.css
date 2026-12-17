@@ -1,0 +1,30 @@
+/* Paleta do planejamento. Uso: color: var(--marrom-profundo); */
+:root {
+  --marrom-profundo: #30160D;
+  --marrom-quente: #7C4C37;
+  --terracota: #CB9274;
+  --nude: #F0BC9F;
+  --champagne: #E8D0BD;
+  --off-white: #F7E9DD;
+}
+
+/* Reset básico */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+img, video, iframe { max-width: 100%; }
+
+body {
+  /* TAREFA 1: cor de fundo, cor do texto, fonte e line-height */
+}
+
+section {
+  /* TAREFA 2: espaçamento interno (comece pelo celular) */
+}
+
+/* TAREFA 3: estilize o menu (dica: display: flex) */
+
+/* TAREFA 4: crie a classe .botao (texto em --marrom-profundo sobre --terracota) */
+
+/* TAREFA 5: telas maiores */
+@media (min-width: 768px) {
+}
