@@ -1,4 +1,4 @@
-/* Paleta do planejamento. Uso: color: var(--marrom-profundo); */
+/* Paleta do planejamento */
 :root {
   --marrom-profundo: #30160D;
   --marrom-quente: #7C4C37;
@@ -14,17 +14,58 @@ html { scroll-behavior: smooth; }
 img, video, iframe { max-width: 100%; }
 
 body {
-  /* TAREFA 1: cor de fundo, cor do texto, fonte e line-height */
+  background-color: var(--off-white);
+  color: var(--marrom-profundo);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
 }
 
-section {
-  /* TAREFA 2: espaçamento interno (comece pelo celular) */
+h1, h2, h3 {
+  font-family: Georgia, serif;
+  color: var(--marrom-quente);
 }
 
-/* TAREFA 3: estilize o menu (dica: display: flex) */
+header, footer {
+  background-color: var(--marrom-profundo);
+  color: var(--off-white);
+  padding: 16px 24px;
+}
 
-/* TAREFA 4: crie a classe .botao (texto em --marrom-profundo sobre --terracota) */
+header a { color: var(--off-white); }
 
-/* TAREFA 5: telas maiores */
+header ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  list-style: none;
+  padding-left: 0;
+}
+
+section { padding: 48px 24px; }
+
+ol, ul { padding-left: 20px; }
+
+#estetica, #sobre { background-color: var(--champagne); }
+
+#goldincision {
+  background-color: var(--marrom-profundo);
+  color: var(--off-white);
+}
+
+#goldincision h2,
+#goldincision h3 { color: var(--nude); }
+
+.botao {
+  display: inline-block;
+  margin-top: 24px;
+  padding: 12px 24px;
+  border-radius: 30px;
+  background-color: var(--terracota);
+  color: var(--marrom-profundo);
+  text-decoration: none;
+  font-weight: bold;
+}
+
 @media (min-width: 768px) {
+  section { padding: 72px 15%; }
 }
